@@ -42,7 +42,6 @@ impl GetMovieRatings2XxResponse {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum CriticsRating {
     #[serde(rename = "Rotten")]
@@ -58,7 +57,6 @@ impl Default for CriticsRating {
         Self::Rotten
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum AudienceRating {
     #[serde(rename = "Spilled")]

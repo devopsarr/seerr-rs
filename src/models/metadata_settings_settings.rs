@@ -27,7 +27,6 @@ impl MetadataSettingsSettings {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Tv {
     #[serde(rename = "tvdb")]
@@ -41,7 +40,6 @@ impl Default for Tv {
         Self::Tvdb
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Anime {
     #[serde(rename = "tvdb")]

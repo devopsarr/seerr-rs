@@ -55,7 +55,6 @@ impl CreateRequestRequest {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum MediaType {
     #[serde(rename = "movie")]
