@@ -36,7 +36,6 @@ impl GetTvRatings2XxResponse {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum CriticsRating {
     #[serde(rename = "Rotten")]

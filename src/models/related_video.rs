@@ -39,7 +39,6 @@ impl RelatedVideo {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Type {
     #[serde(rename = "Clip")]
@@ -63,7 +62,6 @@ impl Default for Type {
         Self::Clip
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Site {
     #[serde(rename = "YouTube")]

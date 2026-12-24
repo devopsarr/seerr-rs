@@ -39,7 +39,6 @@ impl Job {
         }
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Type {
     #[serde(rename = "process")]
@@ -53,7 +52,6 @@ impl Default for Type {
         Self::Process
     }
 }
-/// 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum Interval {
     #[serde(rename = "short")]
